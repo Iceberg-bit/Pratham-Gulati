@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 935 268" role="img" aria-labelledby="title">
+  <title id="title">Reddit logo</title>
+  <g transform="translate(0 0)">
+    <path fill="#ff4500" d="M134 0c69 0 126 49 133 116 2 22-1 44-10 63 15 13 11 40-9 48-27 12-54 21-84 27-35 7-72 11-112 11H13c-11 0-16-14-8-22l27-27A134 134 0 0 1 134 0Z"/>
+    <ellipse cx="135" cy="142" rx="86" ry="62" fill="#fff"/>
+    <circle cx="72" cy="126" r="24" fill="#fff"/>
+    <circle cx="199" cy="126" r="24" fill="#fff"/>
+    <circle cx="98" cy="148" r="13" fill="#ff4500"/>
+    <circle cx="174" cy="148" r="13" fill="#ff4500"/>
+    <circle cx="103" cy="141" r="5" fill="#fff" opacity=".72"/>
+    <circle cx="179" cy="141" r="5" fill="#fff" opacity=".72"/>
+    <path d="M103 183c22 17 48 17 70 0" fill="none" stroke="#111" stroke-width="10" stroke-linecap="round"/>
+    <path d="M128 89c5-29 27-46 57-47" fill="none" stroke="#202020" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="202" cy="40" r="18" fill="#fff"/>
+    <circle cx="202" cy="40" r="18" fill="#e5e5e5" opacity=".35"/>
+  </g>
+  <text x="320" y="222" fill="#ff4500" font-family="Inter, Arial, sans-serif" font-size="178" font-weight="900">reddit</text>
+</svg>
